@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment / secrets
+.env
+.env.*
+
+# Build / packaging
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+_notebooks/
+
+# Generated tests (skeletons or LLM outputs)
+tests/generated_by_llm.py
+tests/test_*.py
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
